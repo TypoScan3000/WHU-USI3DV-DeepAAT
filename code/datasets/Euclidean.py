@@ -16,9 +16,9 @@ def get_raw_data(conf, scan, flag):
     :param conf:
     :return:
     M - Points Matrix (2mxn)
-    Ns - Inversed Calibration matrix (Ks-1) (mx3x3)
+    Ns - Inverse Calibration matrix (Ks-1) (mx3x3)
     Ps_gt - GT projection matrices (mx3x4)
-    NBs - Normzlize Bifocal Tensor (En) (3mx3m)
+    NBs - Normalize Bifocal Tensor (En) (3mx3m)
     mask - Inlier points mask (2mxn)
     triplets
     """
